@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets (never commit these)
+*.secret
+*.key
+*.pem
+secrets/
+
+# Terraform (if used later)
+*.tfstate
+*.tfstate.*
+.terraform/

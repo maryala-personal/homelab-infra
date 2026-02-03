@@ -1,0 +1,18 @@
+# ingress-nginx Helm values
+# This file is used if deploying via Helm instead of minikube addon
+
+controller:
+  replicaCount: 1
+  resources:
+    requests:
+      cpu: 100m
+      memory: 90Mi
+    limits:
+      cpu: 200m
+      memory: 180Mi
+  service:
+    type: NodePort
+  metrics:
+    enabled: false
+  admissionWebhooks:
+    enabled: false
